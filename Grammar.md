@@ -8,13 +8,13 @@ Expr ::= Ident
       |  List
       |  Tuple
       |  Undefined
-      |  Expr + Expr
-      |  Expr * Expr
-      |  Expr < Expr
-      |  Expr :: Expr
+      |  Expr "+" Expr
+      |  Expr "*" Expr
+      |  Expr "<" Expr
+      |  Expr "::" Expr
       |  Expr Expr
       |  "if" Expr "then" Expr "else" Expr
-      |  "fun" Ident Ident* -> Expr
+      |  "fun" Ident Ident* "->" Expr
       |  "let" Ident Ident* "=" Expr "in" Expr
       |  "let" "rec" Ident Ident* = Expr "in" Expr
       |  "match" Expr "with" "|"? Guard+
