@@ -7,7 +7,7 @@ Expr ::= Ident
       |  Bool
       |  List
       |  Tuple
-      |  Undefined
+      |  "undefined"
       |  Expr "+" Expr
       |  Expr "*" Expr
       |  Expr "<" Expr
